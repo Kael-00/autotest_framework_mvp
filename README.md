@@ -1,2 +1,2 @@
-# autotest_framework_mpv
+# autotest_framework_mvp
 first autotest framework
